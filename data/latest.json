@@ -1,12 +1,12 @@
 {
   "as_of_date": "2026-12-26",
-  "updated_at_kst": "2026-12-26 15:05 KST",
+  "updated_at_kst": "2026-12-26 17:20 KST",
   "finra_date": "2026-12-24",
   "summary": {
     "total": 1,
     "high_risk": 0,
     "risk": 0,
-    "new_count": 1,
+    "new_count": 0,
     "removed_count": 0
   },
   "regsho": [
@@ -18,9 +18,7 @@
       "is_etf": false
     }
   ],
-  "added": [
-    "ELSE"
-  ],
+  "added": [],
   "removed": [],
   "finra_short_volume": {},
   "feeds": {
