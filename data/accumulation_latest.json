@@ -1,0 +1,64 @@
+{
+  "updated_at_kst": "2026-12-26 15:05 KST",
+  "min_dollar_vol": 500000.0,
+  "items": [
+    {
+      "ticker": "HCAI",
+      "name": "HUACHEN AI PARKING MANAGEM-A",
+      "price": 0.02,
+      "price_chg_1d": -27.27,
+      "price_chg_20d": -99.37,
+      "dollar_vol_today": 2959832,
+      "dollar_vol_ratio": 0.28,
+      "vol_vs_10d_sum": 0.58,
+      "range_pos_pct": 0.0,
+      "obv_trend": "하락",
+      "dp_recent": 56.44,
+      "dp_avg20": 50.77,
+      "dp_zscore": 0.0,
+      "hidden_accum": false,
+      "regsho_days": 0,
+      "has_insider_buy": false,
+      "has_13d": false,
+      "has_dilution": false,
+      "scores": {
+        "flow": 8,
+        "dp": 10,
+        "struct": 16,
+        "vol": 8
+      },
+      "total_score": 42,
+      "grade": "주의",
+      "tags": []
+    },
+    {
+      "ticker": "MFSM",
+      "name": "MFS ACTIVE INTER MUNI BOND",
+      "price": 23.94,
+      "price_chg_1d": 0.17,
+      "price_chg_20d": -1.86,
+      "dollar_vol_today": 940842,
+      "dollar_vol_ratio": 1.08,
+      "vol_vs_10d_sum": 0.03,
+      "range_pos_pct": 51.2,
+      "obv_trend": "하락",
+      "dp_recent": 30.15,
+      "dp_avg20": 45.73,
+      "dp_zscore": 0.0,
+      "hidden_accum": false,
+      "regsho_days": 0,
+      "has_insider_buy": false,
+      "has_13d": false,
+      "has_dilution": false,
+      "scores": {
+        "flow": 8,
+        "dp": 0,
+        "struct": 11,
+        "vol": 0
+      },
+      "total_score": 19,
+      "grade": "중립",
+      "tags": []
+    }
+  ]
+}

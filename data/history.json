@@ -1,0 +1,11 @@
+{
+  "last_date": "2026-12-26",
+  "stocks": {
+    "ELSE": {
+      "name": "ELSE",
+      "days": 1,
+      "status": "new",
+      "is_etf": false
+    }
+  }
+}

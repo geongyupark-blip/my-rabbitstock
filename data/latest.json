@@ -1,0 +1,34 @@
+{
+  "as_of_date": "2026-12-26",
+  "updated_at_kst": "2026-12-26 15:05 KST",
+  "finra_date": "2026-12-24",
+  "summary": {
+    "total": 1,
+    "high_risk": 0,
+    "risk": 0,
+    "new_count": 1,
+    "removed_count": 0
+  },
+  "regsho": [
+    {
+      "ticker": "ELSE",
+      "name": "ELSE",
+      "days": 1,
+      "status": "new",
+      "is_etf": false
+    }
+  ],
+  "added": [
+    "ELSE"
+  ],
+  "removed": [],
+  "finra_short_volume": {},
+  "feeds": {
+    "form4": [],
+    "sc13": [],
+    "f13": [],
+    "news_sec": []
+  },
+  "movers": [],
+  "rs_vs_spy": {}
+}

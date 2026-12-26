@@ -1,0 +1,444 @@
+{
+  "AGXI": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 45.05,
+      "total_vol": 54122
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 36.49,
+      "total_vol": 39908
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 40.04,
+      "total_vol": 17515
+    }
+  ],
+  "AKAN": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 49.14,
+      "total_vol": 107790
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 65.99,
+      "total_vol": 211633
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 40.93,
+      "total_vol": 63722
+    }
+  ],
+  "AUUD": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 55.69,
+      "total_vol": 200961
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 51.67,
+      "total_vol": 89796
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 30.8,
+      "total_vol": 28779
+    }
+  ],
+  "CRE": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 18.28,
+      "total_vol": 4643
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 51.47,
+      "total_vol": 3423
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 15.51,
+      "total_vol": 2223
+    }
+  ],
+  "EVRL": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 31.46,
+      "total_vol": 197695
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 49.1,
+      "total_vol": 203229
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 63.52,
+      "total_vol": 78101
+    }
+  ],
+  "FGL": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 43.03,
+      "total_vol": 31149
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 23.15,
+      "total_vol": 90648
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 21.28,
+      "total_vol": 65992
+    }
+  ],
+  "GMM": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 6.95,
+      "total_vol": 29796
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 28.73,
+      "total_vol": 23607
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 32.78,
+      "total_vol": 20759
+    }
+  ],
+  "GNLN": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 54.76,
+      "total_vol": 76897
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 40.19,
+      "total_vol": 94943
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 27.09,
+      "total_vol": 10300
+    }
+  ],
+  "GP": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 35.64,
+      "total_vol": 29405
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 36.09,
+      "total_vol": 32417
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 14.95,
+      "total_vol": 35708
+    }
+  ],
+  "HCAI": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 51.62,
+      "total_vol": 21082404
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 44.25,
+      "total_vol": 14846875
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 56.44,
+      "total_vol": 34872393
+    }
+  ],
+  "IMC": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 28.29,
+      "total_vol": 5060
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 44.34,
+      "total_vol": 6988
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 47.73,
+      "total_vol": 1919
+    }
+  ],
+  "LICN": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 48.57,
+      "total_vol": 45791
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 52.64,
+      "total_vol": 9140
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 51.54,
+      "total_vol": 29279
+    }
+  ],
+  "MB": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 72.87,
+      "total_vol": 19901
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 38.87,
+      "total_vol": 2239
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 68.81,
+      "total_vol": 802
+    }
+  ],
+  "MFSM": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 46.08,
+      "total_vol": 73121
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 60.95,
+      "total_vol": 135876
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 30.15,
+      "total_vol": 15536
+    }
+  ],
+  "NXL": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 56.5,
+      "total_vol": 147008
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 56.1,
+      "total_vol": 96879
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 54.24,
+      "total_vol": 47141
+    }
+  ],
+  "PCLA": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 38.85,
+      "total_vol": 6754
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 36.86,
+      "total_vol": 1620
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 62.67,
+      "total_vol": 736
+    }
+  ],
+  "POM": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 55.63,
+      "total_vol": 70357
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 33.32,
+      "total_vol": 5741
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 21.95,
+      "total_vol": 6123
+    }
+  ],
+  "PPBT": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 24.17,
+      "total_vol": 30806
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 32.64,
+      "total_vol": 11107
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 10.55,
+      "total_vol": 37559
+    }
+  ],
+  "PPCB": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 47.59,
+      "total_vol": 81875
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 55.23,
+      "total_vol": 96232
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 44.26,
+      "total_vol": 42886
+    }
+  ],
+  "RAYA": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 37.85,
+      "total_vol": 6121
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 10.94,
+      "total_vol": 31498
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 7.96,
+      "total_vol": 2799
+    }
+  ],
+  "RPGL": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 43.79,
+      "total_vol": 2411
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 23.27,
+      "total_vol": 739
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 34.66,
+      "total_vol": 2015
+    }
+  ],
+  "SXTC": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 64.33,
+      "total_vol": 199333
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 59.71,
+      "total_vol": 177594
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 60.51,
+      "total_vol": 118510
+    }
+  ],
+  "TWG": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 32.98,
+      "total_vol": 79880
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 40.4,
+      "total_vol": 110121
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 27.2,
+      "total_vol": 12739
+    }
+  ],
+  "WHLR": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 36.31,
+      "total_vol": 128341
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 51.51,
+      "total_vol": 68631
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 51.67,
+      "total_vol": 145206
+    }
+  ],
+  "WLDS": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 24.43,
+      "total_vol": 26463
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 36.04,
+      "total_vol": 36055
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 15.69,
+      "total_vol": 4156
+    }
+  ],
+  "ZNB": [
+    {
+      "date": "2026-12-22",
+      "short_ratio": 48.11,
+      "total_vol": 65710
+    },
+    {
+      "date": "2026-12-23",
+      "short_ratio": 29.83,
+      "total_vol": 52116
+    },
+    {
+      "date": "2026-12-24",
+      "short_ratio": 46.97,
+      "total_vol": 18313
+    }
+  ]
+}
