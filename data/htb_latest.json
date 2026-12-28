@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-29 08:01 KST",
+  "updated_at_kst": "2026-12-29 08:46 KST",
   "source": "IBKR public shortstock FTP (usa.txt)",
   "fx_usd_krw": 1380.0,
   "total": 150,
@@ -298,7 +298,7 @@
       "ctb_pct": 662.97,
       "rebate_pct": -658.83,
       "rebate_estimated": false,
-      "available": 60,
+      "available": 100,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
