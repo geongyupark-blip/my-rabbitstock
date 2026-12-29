@@ -1,7 +1,7 @@
 {
-  "as_of_date": "2026-12-28",
-  "updated_at_kst": "2026-12-28 10:54 KST",
-  "finra_date": "2026-12-24",
+  "as_of_date": "2026-12-29",
+  "updated_at_kst": "2026-12-29 12:01 KST",
+  "finra_date": "2026-12-28",
   "summary": {
     "total": 1,
     "high_risk": 0,
@@ -13,7 +13,7 @@
     {
       "ticker": "ELSE",
       "name": "ELSE",
-      "days": 2,
+      "days": 3,
       "status": "continuing",
       "is_etf": false
     }
