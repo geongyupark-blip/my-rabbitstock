@@ -1,5 +1,5 @@
 {
-  "updated_at_kst": "2026-12-30 08:23 KST",
+  "updated_at_kst": "2026-12-30 08:56 KST",
   "source": "IBKR public shortstock FTP (usa.txt)",
   "fx_usd_krw": 1380.0,
   "total": 150,
@@ -19,8 +19,8 @@
     {
       "ticker": "BDRX",
       "name": "BIODEXA PHARMACEUTICALS-ADR",
-      "ctb_pct": 1086.04,
-      "rebate_pct": -1081.9,
+      "ctb_pct": 1070.5,
+      "rebate_pct": -1066.36,
       "rebate_estimated": false,
       "available": 15000,
       "short_interest_pct": null,
@@ -47,6 +47,18 @@
       "rebate_pct": -953.96,
       "rebate_estimated": false,
       "available": 100000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
+      "ticker": "NIVF",
+      "name": "NEWGEN GLOBAL LTD",
+      "ctb_pct": 952.51,
+      "rebate_pct": -948.37,
+      "rebate_estimated": false,
+      "available": 400,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -91,8 +103,8 @@
     {
       "ticker": "EZGO",
       "name": "EZGO TECHNOLOGIES LTD",
-      "ctb_pct": 858.15,
-      "rebate_pct": -854.01,
+      "ctb_pct": 857.37,
+      "rebate_pct": -853.23,
       "rebate_estimated": false,
       "available": 5000,
       "short_interest_pct": null,
@@ -139,8 +151,8 @@
     {
       "ticker": "CLRO",
       "name": "CLEARONE INC",
-      "ctb_pct": 784.15,
-      "rebate_pct": -780.01,
+      "ctb_pct": 785.66,
+      "rebate_pct": -781.52,
       "rebate_estimated": false,
       "available": 30000,
       "short_interest_pct": null,
@@ -199,8 +211,8 @@
     {
       "ticker": "MYND",
       "name": "MYND.AI INC",
-      "ctb_pct": 705.94,
-      "rebate_pct": -701.8,
+      "ctb_pct": 718.47,
+      "rebate_pct": -714.33,
       "rebate_estimated": false,
       "available": 75000,
       "short_interest_pct": null,
@@ -343,10 +355,22 @@
     {
       "ticker": "EVRL",
       "name": "EVERLI GLOBAL HOLDINGS INC",
-      "ctb_pct": 601.44,
-      "rebate_pct": -597.3,
+      "ctb_pct": 604.87,
+      "rebate_pct": -600.73,
       "rebate_estimated": false,
       "available": 150000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
+      "ticker": "POM",
+      "name": "POMDOCTOR LTD - A",
+      "ctb_pct": 599.45,
+      "rebate_pct": -595.31,
+      "rebate_estimated": false,
+      "available": 25000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -365,6 +389,18 @@
       "daily_history": []
     },
     {
+      "ticker": "CSAI",
+      "name": "CLOUDASTRUCTURE INC-A",
+      "ctb_pct": 578.46,
+      "rebate_pct": -574.32,
+      "rebate_estimated": false,
+      "available": 20000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "FABTQ.OLD",
       "name": "FAT BRANDS INC-CL B",
       "ctb_pct": 562.65,
@@ -377,24 +413,12 @@
       "daily_history": []
     },
     {
-      "ticker": "CSAI",
-      "name": "CLOUDASTRUCTURE INC-A",
-      "ctb_pct": 560.65,
-      "rebate_pct": -556.51,
-      "rebate_estimated": false,
-      "available": 20000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "WHLR",
       "name": "WHEELER REAL ESTATE INVESTME",
       "ctb_pct": 558.42,
       "rebate_pct": -554.28,
       "rebate_estimated": false,
-      "available": 100000,
+      "available": 150000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -415,8 +439,8 @@
     {
       "ticker": "CNEY",
       "name": "CN ENERGY GROUP INC-A",
-      "ctb_pct": 549.65,
-      "rebate_pct": -545.51,
+      "ctb_pct": 550.85,
+      "rebate_pct": -546.71,
       "rebate_estimated": false,
       "available": 750000,
       "short_interest_pct": null,
@@ -451,8 +475,8 @@
     {
       "ticker": "LICN",
       "name": "LICHEN INTERNATIONAL LTD",
-      "ctb_pct": 539.2,
-      "rebate_pct": -535.06,
+      "ctb_pct": 527.63,
+      "rebate_pct": -523.49,
       "rebate_estimated": false,
       "available": 35000,
       "short_interest_pct": null,
@@ -545,24 +569,24 @@
       "daily_history": []
     },
     {
-      "ticker": "JZ",
-      "name": "JIANZHI EDUCATION TECHNOLOGY",
-      "ctb_pct": 490.25,
-      "rebate_pct": -486.11,
+      "ticker": "CRIS",
+      "name": "CURIS INC",
+      "ctb_pct": 493.48,
+      "rebate_pct": -489.34,
       "rebate_estimated": false,
-      "available": 90000,
+      "available": 35000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
       "daily_history": []
     },
     {
-      "ticker": "CRIS",
-      "name": "CURIS INC",
-      "ctb_pct": 486.07,
-      "rebate_pct": -481.93,
+      "ticker": "JZ",
+      "name": "JIANZHI EDUCATION TECHNOLOGY",
+      "ctb_pct": 490.25,
+      "rebate_pct": -486.11,
       "rebate_estimated": false,
-      "available": 35000,
+      "available": 90000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -595,8 +619,8 @@
     {
       "ticker": "POAS",
       "name": "PHAOS TECHNOLOGY HOLDINGS-A",
-      "ctb_pct": 478.82,
-      "rebate_pct": -474.68,
+      "ctb_pct": 479.0,
+      "rebate_pct": -474.86,
       "rebate_estimated": false,
       "available": 20000,
       "short_interest_pct": null,
@@ -607,8 +631,8 @@
     {
       "ticker": "RUBI",
       "name": "RUBICO INC",
-      "ctb_pct": 475.12,
-      "rebate_pct": -470.98,
+      "ctb_pct": 471.55,
+      "rebate_pct": -467.41,
       "rebate_estimated": false,
       "available": 7000,
       "short_interest_pct": null,
@@ -809,6 +833,18 @@
       "daily_history": []
     },
     {
+      "ticker": "SCNI",
+      "name": "SCINAI IMMUNOTHERAPEUTICS LT",
+      "ctb_pct": 403.57,
+      "rebate_pct": -399.43,
+      "rebate_estimated": false,
+      "available": 100000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "BGLC",
       "name": "BIONEXUS GENE LAB CORP",
       "ctb_pct": 402.28,
@@ -821,12 +857,12 @@
       "daily_history": []
     },
     {
-      "ticker": "SCNI",
-      "name": "SCINAI IMMUNOTHERAPEUTICS LT",
-      "ctb_pct": 399.06,
-      "rebate_pct": -394.92,
+      "ticker": "BRAI",
+      "name": "BRAIIN LTD",
+      "ctb_pct": 397.14,
+      "rebate_pct": -393.0,
       "rebate_estimated": false,
-      "available": 100000,
+      "available": 200000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -845,18 +881,6 @@
       "daily_history": []
     },
     {
-      "ticker": "BRAI",
-      "name": "BRAIIN LTD",
-      "ctb_pct": 395.87,
-      "rebate_pct": -391.73,
-      "rebate_estimated": false,
-      "available": 200000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "HCRB",
       "name": "HARTFORD CORE BOND ETF",
       "ctb_pct": 392.42,
@@ -869,24 +893,24 @@
       "daily_history": []
     },
     {
-      "ticker": "MOTS",
-      "name": "MOTUS GI HOLDINGS INC",
-      "ctb_pct": 389.87,
-      "rebate_pct": -385.73,
+      "ticker": "JAGX",
+      "name": "JAGUAR HEALTH INC",
+      "ctb_pct": 390.58,
+      "rebate_pct": -386.44,
       "rebate_estimated": false,
-      "available": 300000,
+      "available": 1000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
       "daily_history": []
     },
     {
-      "ticker": "JAGX",
-      "name": "JAGUAR HEALTH INC",
-      "ctb_pct": 389.5,
-      "rebate_pct": -385.36,
+      "ticker": "MOTS",
+      "name": "MOTUS GI HOLDINGS INC",
+      "ctb_pct": 389.87,
+      "rebate_pct": -385.73,
       "rebate_estimated": false,
-      "available": 1000,
+      "available": 300000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -1013,18 +1037,6 @@
       "daily_history": []
     },
     {
-      "ticker": "POM",
-      "name": "POMDOCTOR LTD - A",
-      "ctb_pct": 342.48,
-      "rebate_pct": -338.34,
-      "rebate_estimated": false,
-      "available": 25000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "SEELQ",
       "name": "SEELOS THERAPEUTICS INC",
       "ctb_pct": 338.74,
@@ -1039,10 +1051,10 @@
     {
       "ticker": "XXI",
       "name": "TWENTY ONE CAPITAL INC-CL A",
-      "ctb_pct": 331.84,
-      "rebate_pct": -327.7,
+      "ctb_pct": 335.38,
+      "rebate_pct": -331.24,
       "rebate_estimated": false,
-      "available": 15000,
+      "available": 10000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -1055,18 +1067,6 @@
       "rebate_pct": -327.7,
       "rebate_estimated": false,
       "available": 50000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
-      "ticker": "GOVX",
-      "name": "GEOVAX LABS INC",
-      "ctb_pct": 331.34,
-      "rebate_pct": -327.2,
-      "rebate_estimated": false,
-      "available": 90000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -1099,8 +1099,8 @@
     {
       "ticker": "LGHL",
       "name": "LION GROUP HOLDING LTD-S ADR",
-      "ctb_pct": 329.63,
-      "rebate_pct": -325.49,
+      "ctb_pct": 329.77,
+      "rebate_pct": -325.63,
       "rebate_estimated": false,
       "available": 95000,
       "short_interest_pct": null,
@@ -1123,8 +1123,8 @@
     {
       "ticker": "ELRY",
       "name": "ELROY AIR INC",
-      "ctb_pct": 324.45,
-      "rebate_pct": -320.31,
+      "ctb_pct": 328.91,
+      "rebate_pct": -324.77,
       "rebate_estimated": false,
       "available": 40000,
       "short_interest_pct": null,
@@ -1133,10 +1133,46 @@
       "daily_history": []
     },
     {
+      "ticker": "GOVX",
+      "name": "GEOVAX LABS INC",
+      "ctb_pct": 325.1,
+      "rebate_pct": -320.96,
+      "rebate_estimated": false,
+      "available": 90000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
+      "ticker": "SMX",
+      "name": "SMX SECURITY MATTERS PLC",
+      "ctb_pct": 324.56,
+      "rebate_pct": -320.42,
+      "rebate_estimated": false,
+      "available": 20000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "JEM",
       "name": "707 CAYMAN HOLDINGS LTD-A",
-      "ctb_pct": 324.29,
-      "rebate_pct": -320.15,
+      "ctb_pct": 323.86,
+      "rebate_pct": -319.72,
+      "rebate_estimated": false,
+      "available": 100,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
+      "ticker": "NBTX",
+      "name": "NANOBIOTIX SA - ADR",
+      "ctb_pct": 317.3,
+      "rebate_pct": -313.16,
       "rebate_estimated": false,
       "available": 100,
       "short_interest_pct": null,
@@ -1181,6 +1217,18 @@
       "daily_history": []
     },
     {
+      "ticker": "TRUG",
+      "name": "TRUGOLF HOLDINGS INC-CL A",
+      "ctb_pct": 311.0,
+      "rebate_pct": -306.86,
+      "rebate_estimated": false,
+      "available": 100000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "NUTR",
       "name": "NUSATRIP INC",
       "ctb_pct": 310.77,
@@ -1193,36 +1241,12 @@
       "daily_history": []
     },
     {
-      "ticker": "TRUG",
-      "name": "TRUGOLF HOLDINGS INC-CL A",
-      "ctb_pct": 310.16,
-      "rebate_pct": -306.02,
-      "rebate_estimated": false,
-      "available": 100000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "PMAX",
       "name": "POWELL MAX LTD-CL A",
       "ctb_pct": 308.36,
       "rebate_pct": -304.22,
       "rebate_estimated": false,
       "available": 100000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
-      "ticker": "NBTX",
-      "name": "NANOBIOTIX SA - ADR",
-      "ctb_pct": 307.43,
-      "rebate_pct": -303.29,
-      "rebate_estimated": false,
-      "available": 100,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -1325,6 +1349,18 @@
       "daily_history": []
     },
     {
+      "ticker": "NSTR",
+      "name": "NORTHSTAR EARTH &amp; SPACE ENTE",
+      "ctb_pct": 292.52,
+      "rebate_pct": -288.38,
+      "rebate_estimated": false,
+      "available": 600000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "DTLAP",
       "name": "BROOKFIELD DTLA FUND 7 5-8% CUM RED PFD SHS SER A",
       "ctb_pct": 282.39,
@@ -1373,18 +1409,6 @@
       "daily_history": []
     },
     {
-      "ticker": "SMX",
-      "name": "SMX SECURITY MATTERS PLC",
-      "ctb_pct": 268.15,
-      "rebate_pct": -264.01,
-      "rebate_estimated": false,
-      "available": 20000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "ENGY",
       "name": "EXPION ENERGY INC",
       "ctb_pct": 268.0,
@@ -1399,8 +1423,8 @@
     {
       "ticker": "OMSW",
       "name": "OHMYSWIFT LTD",
-      "ctb_pct": 262.35,
-      "rebate_pct": -258.21,
+      "ctb_pct": 265.86,
+      "rebate_pct": -261.72,
       "rebate_estimated": false,
       "available": 5700000,
       "short_interest_pct": null,
@@ -1457,6 +1481,18 @@
       "daily_history": []
     },
     {
+      "ticker": "BRNX",
+      "name": "BRENX LTD",
+      "ctb_pct": 254.05,
+      "rebate_pct": -249.91,
+      "rebate_estimated": false,
+      "available": 7000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "PSA PRU",
       "name": "PUBLIC STORAGE",
       "ctb_pct": 253.59,
@@ -1505,18 +1541,6 @@
       "daily_history": []
     },
     {
-      "ticker": "BRNX",
-      "name": "BRENX LTD",
-      "ctb_pct": 246.1,
-      "rebate_pct": -241.96,
-      "rebate_estimated": false,
-      "available": 7000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "EPR PRC",
       "name": "ENTERTAINMENT PPTYS TRUST 5.75% SER C PFD",
       "ctb_pct": 242.76,
@@ -1553,6 +1577,18 @@
       "daily_history": []
     },
     {
+      "ticker": "MEDS",
+      "name": "DATAMEDS AI INC",
+      "ctb_pct": 240.53,
+      "rebate_pct": -236.39,
+      "rebate_estimated": false,
+      "available": 550000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
       "ticker": "NWGL",
       "name": "CL WORKSHOP GROUP LTD",
       "ctb_pct": 240.07,
@@ -1565,24 +1601,24 @@
       "daily_history": []
     },
     {
-      "ticker": "BENF",
-      "name": "BENEFICIENT - CLASS A",
-      "ctb_pct": 239.03,
-      "rebate_pct": -234.89,
-      "rebate_estimated": false,
-      "available": 350000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "GMEX",
       "name": "GMEX ROBOTICS CORPORATION",
       "ctb_pct": 237.87,
       "rebate_pct": -233.73,
       "rebate_estimated": false,
       "available": 30000,
+      "short_interest_pct": null,
+      "short_volume_pct": null,
+      "dtc": null,
+      "daily_history": []
+    },
+    {
+      "ticker": "BENF",
+      "name": "BENEFICIENT - CLASS A",
+      "ctb_pct": 237.18,
+      "rebate_pct": -233.04,
+      "rebate_estimated": false,
+      "available": 350000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
@@ -1721,18 +1757,6 @@
       "daily_history": []
     },
     {
-      "ticker": "SDM",
-      "name": "SMART DIGITAL GROUP LTD",
-      "ctb_pct": 220.44,
-      "rebate_pct": -216.3,
-      "rebate_estimated": false,
-      "available": 35000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
       "ticker": "XAGE",
       "name": "LONGEVITY HEALTH HOLDINGS IN",
       "ctb_pct": 219.78,
@@ -1775,30 +1799,6 @@
       "rebate_pct": -213.95,
       "rebate_estimated": false,
       "available": 1400000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
-      "ticker": "MEDS",
-      "name": "DATAMEDS AI INC",
-      "ctb_pct": 217.66,
-      "rebate_pct": -213.52,
-      "rebate_estimated": false,
-      "available": 550000,
-      "short_interest_pct": null,
-      "short_volume_pct": null,
-      "dtc": null,
-      "daily_history": []
-    },
-    {
-      "ticker": "IPDN",
-      "name": "PROFESSIONAL DIVERSITY NETWO",
-      "ctb_pct": 216.63,
-      "rebate_pct": -212.49,
-      "rebate_estimated": false,
-      "available": 65000,
       "short_interest_pct": null,
       "short_volume_pct": null,
       "dtc": null,
