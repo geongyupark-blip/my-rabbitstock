@@ -19,6 +19,11 @@
       "date": "2026-12-28",
       "short_ratio": 31.72,
       "total_vol": 23595
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 35.52,
+      "total_vol": 10330
     }
   ],
   "AKAN": [
@@ -58,6 +63,11 @@
       "date": "2026-12-28",
       "short_ratio": 54.11,
       "total_vol": 51852
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 62.75,
+      "total_vol": 64173
     }
   ],
   "CRE": [
@@ -97,6 +107,16 @@
       "date": "2026-12-24",
       "short_ratio": 63.52,
       "total_vol": 78101
+    },
+    {
+      "date": "2026-12-28",
+      "short_ratio": 54.68,
+      "total_vol": 42212927
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 52.61,
+      "total_vol": 3492099
     }
   ],
   "FGL": [
@@ -119,6 +139,11 @@
       "date": "2026-12-28",
       "short_ratio": 42.34,
       "total_vol": 80294
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 24.63,
+      "total_vol": 38310
     }
   ],
   "GMM": [
@@ -163,6 +188,11 @@
       "date": "2026-12-28",
       "short_ratio": 52.08,
       "total_vol": 18112
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 31.32,
+      "total_vol": 11987
     }
   ],
   "GP": [
@@ -185,6 +215,11 @@
       "date": "2026-12-28",
       "short_ratio": 32.04,
       "total_vol": 67248
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 45.09,
+      "total_vol": 39335
     }
   ],
   "HCAI": [
@@ -207,6 +242,11 @@
       "date": "2026-12-28",
       "short_ratio": 62.92,
       "total_vol": 35106323
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 65.51,
+      "total_vol": 31390166
     }
   ],
   "IMC": [
@@ -229,6 +269,11 @@
       "date": "2026-12-28",
       "short_ratio": 48.39,
       "total_vol": 19982
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 48.72,
+      "total_vol": 5308
     }
   ],
   "LICN": [
@@ -285,6 +330,11 @@
       "date": "2026-12-28",
       "short_ratio": 21.78,
       "total_vol": 123300
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 31.79,
+      "total_vol": 122839
     }
   ],
   "NXL": [
@@ -324,6 +374,11 @@
       "date": "2026-12-28",
       "short_ratio": 34.39,
       "total_vol": 3661
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 79.36,
+      "total_vol": 2422
     }
   ],
   "POM": [
@@ -346,6 +401,11 @@
       "date": "2026-12-28",
       "short_ratio": 31.92,
       "total_vol": 12549
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 19.42,
+      "total_vol": 4283
     }
   ],
   "PPBT": [
@@ -368,6 +428,11 @@
       "date": "2026-12-28",
       "short_ratio": 34.36,
       "total_vol": 108607
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 52.9,
+      "total_vol": 24740
     }
   ],
   "PPCB": [
@@ -390,6 +455,11 @@
       "date": "2026-12-28",
       "short_ratio": 61.27,
       "total_vol": 11102
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 53.07,
+      "total_vol": 16688
     }
   ],
   "RAYA": [
@@ -412,6 +482,11 @@
       "date": "2026-12-28",
       "short_ratio": 24.99,
       "total_vol": 5503
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 51.74,
+      "total_vol": 13485
     }
   ],
   "RPGL": [
@@ -468,6 +543,11 @@
       "date": "2026-12-28",
       "short_ratio": 30.2,
       "total_vol": 20923
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 38.51,
+      "total_vol": 26459
     }
   ],
   "WHLR": [
@@ -490,6 +570,11 @@
       "date": "2026-12-28",
       "short_ratio": 33.64,
       "total_vol": 165753
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 47.46,
+      "total_vol": 5261346
     }
   ],
   "WLDS": [
@@ -512,6 +597,11 @@
       "date": "2026-12-28",
       "short_ratio": 50.42,
       "total_vol": 17687
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 31.84,
+      "total_vol": 9788
     }
   ],
   "ZNB": [
@@ -534,6 +624,11 @@
       "date": "2026-12-28",
       "short_ratio": 22.64,
       "total_vol": 13181
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 30.88,
+      "total_vol": 23387
     }
   ],
   "CLRO": [
@@ -541,6 +636,11 @@
       "date": "2026-12-28",
       "short_ratio": 45.39,
       "total_vol": 53181
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 52.71,
+      "total_vol": 530887
     }
   ],
   "CSAI": [
@@ -548,6 +648,11 @@
       "date": "2026-12-28",
       "short_ratio": 43.37,
       "total_vol": 1879898
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 51.12,
+      "total_vol": 5159318
     }
   ],
   "EZGO": [
@@ -555,6 +660,11 @@
       "date": "2026-12-28",
       "short_ratio": 45.25,
       "total_vol": 21267
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 21.54,
+      "total_vol": 5640
     }
   ],
   "FCUV": [
@@ -569,6 +679,11 @@
       "date": "2026-12-28",
       "short_ratio": 44.98,
       "total_vol": 425122
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 39.1,
+      "total_vol": 638863
     }
   ],
   "SPRC": [
@@ -583,6 +698,11 @@
       "date": "2026-12-28",
       "short_ratio": 49.55,
       "total_vol": 71160
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 76.59,
+      "total_vol": 23118
     }
   ],
   "TDTH": [
@@ -597,6 +717,71 @@
       "date": "2026-12-28",
       "short_ratio": 67.56,
       "total_vol": 110318
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 37.65,
+      "total_vol": 72738
+    }
+  ],
+  "BDRX": [
+    {
+      "date": "2026-12-28",
+      "short_ratio": 58.88,
+      "total_vol": 136057
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 60.08,
+      "total_vol": 45307
+    }
+  ],
+  "JUNS": [
+    {
+      "date": "2026-12-28",
+      "short_ratio": 47.04,
+      "total_vol": 397413
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 55.83,
+      "total_vol": 2720199
+    }
+  ],
+  "MYND": [
+    {
+      "date": "2026-12-28",
+      "short_ratio": 38.17,
+      "total_vol": 233709
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 67.38,
+      "total_vol": 64078
+    }
+  ],
+  "NIVF": [
+    {
+      "date": "2026-12-28",
+      "short_ratio": 54.58,
+      "total_vol": 98658
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 53.26,
+      "total_vol": 102140
+    }
+  ],
+  "SVRE": [
+    {
+      "date": "2026-12-28",
+      "short_ratio": 39.5,
+      "total_vol": 15574
+    },
+    {
+      "date": "2026-12-29",
+      "short_ratio": 38.83,
+      "total_vol": 10541
     }
   ]
 }
