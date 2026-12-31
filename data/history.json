@@ -1,9 +1,9 @@
 {
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "stocks": {
     "ELSE": {
       "name": "ELSE",
-      "days": 4,
+      "days": 5,
       "status": "continuing",
       "is_etf": false
     }
